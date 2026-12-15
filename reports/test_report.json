@@ -1,0 +1,99 @@
+{
+    "report_info": {
+        "report_type": "Automated Test Analysis Report",
+        "generated_at": "2026-12-15T12:00:02.348468",
+        "log_folder": "sample_logs"
+    },
+    "summary": {
+        "test_runs": 2,
+        "total_tests": 12,
+        "passed": 9,
+        "failed": 2,
+        "warnings": 1,
+        "overall_pass_rate": 75.0,
+        "total_runtime": 65.12
+    },
+    "failed_tests": [
+        {
+            "test": "Communication_Link",
+            "error": "Timeout after 30 seconds"
+        },
+        {
+            "test": "Navigation_System",
+            "error": "Sensor data unavailable"
+        }
+    ],
+    "warnings": [
+        {
+            "test": "Telemetry_Output",
+            "warning": "Response time exceeded expected threshold"
+        }
+    ],
+    "slowest_tests": [
+        {
+            "test": "Communication_Link",
+            "duration": 30.02,
+            "status": "FAIL"
+        },
+        {
+            "test": "Navigation_System",
+            "duration": 8.72,
+            "status": "FAIL"
+        },
+        {
+            "test": "Navigation_System",
+            "duration": 5.41,
+            "status": "PASS"
+        },
+        {
+            "test": "Communication_Link",
+            "duration": 4.27,
+            "status": "PASS"
+        },
+        {
+            "test": "Telemetry_Output",
+            "duration": 3.14,
+            "status": "WARNING"
+        }
+    ],
+    "recurring_failures": [
+        {
+            "test": "Communication_Link",
+            "failures": 1,
+            "total_runs": 2,
+            "failure_rate": 50.0
+        },
+        {
+            "test": "Navigation_System",
+            "failures": 1,
+            "total_runs": 2,
+            "failure_rate": 50.0
+        }
+    ],
+    "average_test_durations": [
+        {
+            "test": "Communication_Link",
+            "average_duration": 17.145
+        },
+        {
+            "test": "Navigation_System",
+            "average_duration": 7.065
+        },
+        {
+            "test": "Telemetry_Output",
+            "average_duration": 3.01
+        },
+        {
+            "test": "Power_On",
+            "average_duration": 2.2800000000000002
+        },
+        {
+            "test": "Sensor_Initialization",
+            "average_duration": 1.875
+        },
+        {
+            "test": "Shutdown",
+            "average_duration": 1.185
+        }
+    ]
+}
