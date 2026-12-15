@@ -1,0 +1,23 @@
+TEST: Power_On
+STATUS: PASS
+DURATION: 2.15s
+
+TEST: Sensor_Initialization
+STATUS: PASS
+DURATION: 1.92s
+
+TEST: Communication_Link
+STATUS: PASS
+DURATION: 4.27s
+
+TEST: Telemetry_Output
+STATUS: PASS
+DURATION: 2.88s
+
+TEST: Navigation_System
+STATUS: PASS
+DURATION: 5.41s
+
+TEST: Shutdown
+STATUS: PASS
+DURATION: 1.16s

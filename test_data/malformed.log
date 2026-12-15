@@ -1,0 +1,12 @@
+TEST: Power_On
+STATUS: PASS
+DURATION: 2.41s
+
+TEST: Broken_Test
+STATUS: FAIL
+ERROR: Test failed unexpectedly
+
+TEST: Missing_Duration
+STATUS: PASS
+
+THIS IS AN INVALID LINE

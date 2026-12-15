@@ -1,0 +1,26 @@
+TEST: Power_On
+STATUS: PASS
+DURATION: 2.41s
+
+TEST: Sensor_Initialization
+STATUS: PASS
+DURATION: 1.83s
+
+TEST: Communication_Link
+STATUS: FAIL
+ERROR: Timeout after 30 seconds
+DURATION: 30.02s
+
+TEST: Telemetry_Output
+STATUS: WARNING
+WARNING: Response time exceeded expected threshold
+DURATION: 3.14s
+
+TEST: Navigation_System
+STATUS: FAIL
+ERROR: Sensor data unavailable
+DURATION: 8.72s
+
+TEST: Shutdown
+STATUS: PASS
+DURATION: 1.21s

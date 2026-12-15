@@ -1,0 +1,20 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+
+# IDE settings
+.idea/
+
+# Operating system files
+.DS_Store
+
+# Generated reports
+reports/*.json
