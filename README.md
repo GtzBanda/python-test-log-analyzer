@@ -1,75 +1,56 @@
-# Test Log Analyzer
+# Python Test Log Analyzer
 
-A Python-based test log analysis tool that processes software test execution logs, identifies failures and warnings, evaluates execution performance, and presents the results through an interactive Streamlit dashboard.
+A Python-based test log analysis project built to practice software testing, log processing, failure detection, performance analysis, and automated reporting.
 
-## Project Overview
+## Live Demo
 
-The Test Log Analyzer was developed to make software test results easier to interpret and evaluate.
+[Open the Python Test Log Analyzer](https://python-test-log-analyzer-5vdhq3z2eqfl8tr2zp7yaf.streamlit.app/)
 
-Instead of manually reviewing individual test logs, the application extracts important execution data and organizes it into a centralized dashboard. This allows users to quickly identify failed tests, monitor execution times, recognize recurring failures, and compare results across multiple test runs.
+## What It Does
 
-The project uses sample spacecraft subsystem test logs to demonstrate its analysis and reporting capabilities.
+The project processes sample spacecraft subsystem test logs and analyzes software test execution results, including:
 
-## Key Features
+- Test execution summaries
+- Passed and failed tests
+- Failure messages
+- Warning detection
+- Test execution times
+- Performance trends
+- Recurring failures
+- Comparisons between test runs
 
-- **Automated Log Analysis:** Processes test execution logs and extracts relevant test results.
-- **Execution Summaries:** Displays total test runs, test counts, pass rates, and overall runtime.
-- **Failure Detection:** Identifies failed tests and displays their associated error messages.
-- **Warning Detection:** Highlights tests that generate performance or execution warnings.
-- **Performance Analysis:** Identifies the slowest tests and calculates average execution durations.
-- **Recurring Failure Detection:** Identifies tests that fail across multiple test runs.
-- **Test Run Comparison:** Compares execution results across separate test runs.
-- **Interactive Dashboard:** Presents analyzed data through visualizations, metrics, and organized tables.
+Python extracts relevant information from the logs and generates structured JSON reports. A Streamlit dashboard presents the results in an organized, interactive interface.
 
-## How It Works
+## Software Testing
 
-The application follows a straightforward analysis workflow:
+The project uses `pytest` to test and validate the log analysis functionality.
 
-1. Test execution logs are provided as input.
-2. Python processes the logs and extracts test results.
-3. The analyzer generates a structured JSON report.
-4. Streamlit reads the report and displays the results in an interactive dashboard.
+Testing focuses on ensuring that the application correctly processes test logs, identifies results, detects issues, and generates structured reports.
 
 ## Dashboard
 
-The dashboard provides a centralized view of test execution results, including system overview metrics, test status distribution, detected issues, performance analysis, and comparisons between test runs.
+The dashboard provides:
 
-## Technologies Used
+- Overall test execution summaries
+- Test status distribution
+- Failure and warning details
+- Execution performance analysis
+- Slowest test identification
+- Recurring failure detection
+- Comparisons between test runs
+- Organized test results and reports
 
-- **Python** – Log processing and data analysis.
-- **Streamlit** – Interactive dashboard development.
-- **Pandas** – Data organization and manipulation.
-- **JSON** – Structured test report generation and storage.
-- **Pytest** – Software testing and test validation.
+## Technologies
 
-## Project Structure
+- Python
+- pytest
+- Streamlit
+- Pandas
+- JSON
+- Git & GitHub
 
-```text
-PythonProject3/
-│
-├── analyzer.py
-├── main.py
-├── dashboard.py
-│
-├── reports/
-│   └── test_report.json
-│
-├── sample_logs/
-│   ├── test_run_01.log
-│   └── test_run_02.log
-│
-├── test_data/
-│
-└── tests/
-```
+## Project Purpose
 
-## Project Scope
+This project was created to build practical experience with software testing, log analysis, debugging, performance monitoring, and automated reporting using sample spacecraft subsystem test data.
 
-This project demonstrates log analysis and reporting using sample test execution data. It does not directly execute spacecraft hardware tests, control spacecraft subsystems, or connect to live satellite telemetry systems.
-
-The focus is on processing existing test results and presenting useful information for software testing, troubleshooting, and performance evaluation.
-
----
-
-**Project:** Test Log Analyzer  
-**Focus:** Software Testing | Test Log Analysis | Performance Monitoring
+The project analyzes existing test results. It does not directly execute spacecraft hardware tests, control spacecraft subsystems, or connect to live satellite telemetry systems.
